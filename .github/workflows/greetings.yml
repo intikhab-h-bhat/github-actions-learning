@@ -1,0 +1,21 @@
+name: Greetings Workflow
+
+on: workflow_dispatch
+
+env:
+  Day_Of_Week: "Monday"
+
+
+
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+
+    env:
+      MESSAGE: "Hello"
+      
+    steps:
+      - name: Greet
+        run: echo "$MESSAGE $FIRST_NAME, today is $Day_Of_Week"
+        env:
+          FIRST_NAME: "Mona"
