@@ -18,4 +18,4 @@ jobs:
       - name: Greet
         run: echo "$MESSAGE $FIRST_NAME, today is $Day_Of_Week"
         env:
-          FIRST_NAME: "Mona"
+          FIRS_NAME: "Mona"
